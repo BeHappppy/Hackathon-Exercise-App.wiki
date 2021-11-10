@@ -1,0 +1,3 @@
+## What does the name of our app mean?
+
+Vita means "Life" in Latin, so our app's name (fully translated) means "life plan" Which fits what we are trying to do with out app. our app is designed to help people make and achieve reasonable daily workout goals, so that people can become more active and healthy without having as much of the stress that comes with starting working out. Starting out can be intimidating, there are so many different types of workouts out there and so many smaller categories in them; take weight-lifting for example
