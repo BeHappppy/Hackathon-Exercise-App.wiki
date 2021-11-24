@@ -1,3 +1,0 @@
-## The user's list of daily workouts to complete
-
-The workout checklist takes the users daily goals and puts them in (shockingly) a checklist, from there the user can check off their workouts as they complete them throughout the day with no set schedule (Finished 10 pushups today in the morning, check it off! Finished the same tomorrow but in the afternoon, check it off!). The user can use this to check throughout the day what they still need to complete and what they already completed (or see when they are done completely)
