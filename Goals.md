@@ -1,0 +1,3 @@
+## Keeping track of your goals
+
+The goals page allows the user to add workouts to there plan and check them off as they complete them, This allows the user to keep track of what they need to accomplish for the day (what workouts they haven't completed yet) and what they already completed (what workouts they have done). This allows the user to have a good way of seeing what needs to be done without feeling overwhelmed (how much there is to do)
